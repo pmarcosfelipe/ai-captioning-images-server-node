@@ -1,5 +1,7 @@
-function translateToPTBR(caption_EN) {
-  return [{ translated_caption: 'Legenda traduzida pela API...' }];
+const { Translator } = require('./Translator');
+
+async function translate(caption_EN) {
+  return Translator.translate(caption_EN);
 }
 
-exports.translateToPTBR = translateToPTBR;
+exports.translate = translate;
